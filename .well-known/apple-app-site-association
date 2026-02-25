@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "T84ND733XH.com.anonymous.trekme",
+        "paths": ["/trekme-vk", "/trekme-vk/*"]
+      }
+    ]
+  }
+}
